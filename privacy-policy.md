@@ -157,7 +157,7 @@ Issuepad は13歳未満の児童を対象としたものではありません。
 
 - 本文書冒頭の「最終更新日」を更新
 - 重要な変更についてはアプリを通じて通知
-- 更新されたポリシーを https://iwaki-syogo.github.io/Issuepad/privacy-policy に掲載
+- 更新されたポリシーを https://iwaki-syogo.github.io/issuepad-pages/privacy-policy に掲載
 
 変更の掲載後に Issuepad の利用を継続することにより、更新されたプライバシーポリシーに同意したものとみなされます。
 
